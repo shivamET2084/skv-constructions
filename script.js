@@ -1,6 +1,6 @@
 
 // =====================================
-// SKV CONSTRUCTIONS
+// SHIVA FURNITURES
 // JAVASCRIPT FUNCTIONALITY
 // =====================================
 
