@@ -38,7 +38,7 @@ navigationLinks.forEach(function (link) {
 
 // 3. WHATSAPP ENQUIRY MESSAGE
 
-const phoneNumber = "919346515834";
+const phoneNumber = "919695344800";
 
 const message =
     "I visited your website and was impressed by your carpentry work. I am interested in your services and would like to discuss my requirements. Thank you!";
